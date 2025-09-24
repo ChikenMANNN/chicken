@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft 2D - Block Building Adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="logo">
+            <span class="minecraft-symbol">⛏</span>
+            <span class="logo-text">MINECRAFT 2D</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">HOME</a></li>
+            <li><a href="#game" class="nav-link">PLAY GAME</a></li>
+            <li><a href="#features" class="nav-link">FEATURES</a></li>
+            <li><a href="#controls" class="nav-link">CONTROLS</a></li>
+            <li><a href="#about" class="nav-link">ABOUT</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="minecraft-text">MINECRAFT</span>
+                    <span class="dimension-text">2D EDITION</span>
+                    <span class="adventure-text">BUILD & EXPLORE</span>
+                </h1>
+                <p class="hero-subtitle">Craft, build, and survive in a pixelated 2D world</p>
+                <div class="floating-blocks" id="blocks"></div>
+                <button class="cta-button">START CRAFTING</button>
+            </div>
+        </section>
+
+        <section id="game" class="section game-section">
+            <div class="container">
+                <h2 class="section-title">PLAY MINECRAFT 2D</h2>
+                <div class="game-container">
+                    <canvas id="gameCanvas" width="1200" height="600"></canvas>
+                    <div class="game-ui">
+                        <div class="health-bar">
+                            <span>Health: </span>
+                            <div class="hearts" id="hearts"></div>
+                        </div>
+                        <div class="inventory" id="inventory">
+                            <div class="inventory-slot selected" data-block="grass">
+                                <span class="block-icon">🌱</span>
+                                <span class="block-count" id="grass-count">64</span>
+                            </div>
+                            <div class="inventory-slot" data-block="dirt">
+                                <span class="block-icon">🟤</span>
+                                <span class="block-count" id="dirt-count">32</span>
+                            </div>
+                            <div class="inventory-slot" data-block="stone">
+                                <span class="block-icon">⬜</span>
+                                <span class="block-count" id="stone-count">16</span>
+                            </div>
+                            <div class="inventory-slot" data-block="wood">
+                                <span class="block-icon">🟨</span>
+                                <span class="block-count" id="wood-count">8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section alt-section">
+            <div class="container">
+                <h2 class="section-title">GAME FEATURES</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="card-header">
+                            <span class="card-icon">🌍</span>
+                            <h3>WORLD GENERATION</h3>
+                        </div>
+                        <p>Procedurally generated worlds with rolling hills, grass plains, and underground caverns to explore.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-header">
+                            <span class="card-icon">🔨</span>
+                            <h3>BLOCK BUILDING</h3>
+                        </div>
+                        <p>Break and place blocks to build structures, dig tunnels, and reshape the world to your imagination.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-header">
+                            <span class="card-icon">🏃</span>
+                            <h3>PLAYER MOVEMENT</h3>
+                        </div>
+                        <p>Smooth 2D platformer controls with jumping, running, and gravity physics for realistic gameplay.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎆</span>
+                            <h3>PIXEL PERFECT</h3>
+                        </div>
+                        <p>Authentic pixelated graphics that capture the classic Minecraft aesthetic in a 2D perspective.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="controls" class="section">
+            <div class="container">
+                <h2 class="section-title">GAME CONTROLS</h2>
+                <div class="controls-grid">
+                    <div class="control-group">
+                        <h3>MOVEMENT</h3>
+                        <div class="control-item">
+                            <span class="key">W / ↑</span>
+                            <span class="action">Jump</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">A / ←</span>
+                            <span class="action">Move Left</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">S / ↓</span>
+                            <span class="action">Crouch</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">D / →</span>
+                            <span class="action">Move Right</span>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <h3>BUILDING</h3>
+                        <div class="control-item">
+                            <span class="key">LEFT CLICK</span>
+                            <span class="action">Break Block</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">RIGHT CLICK</span>
+                            <span class="action">Place Block</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">1-4</span>
+                            <span class="action">Select Block Type</span>
+                        </div>
+                        <div class="control-item">
+                            <span class="key">SCROLL</span>
+                            <span class="action">Change Block</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section alt-section">
+            <div class="container">
+                <h2 class="section-title">ABOUT MINECRAFT 2D</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>WELCOME TO THE BLOCK WORLD</h3>
+                        <p>Minecraft 2D brings the beloved block-building experience to a side-scrolling perspective. Explore procedurally generated worlds filled with grass plains, underground caverns, and endless possibilities for creativity.</p>
+                        <p>This simplified version captures the essence of Minecraft's core gameplay: breaking blocks, placing blocks, and building whatever your imagination can conceive. The 2D perspective offers a unique take on the classic formula while maintaining the addictive gameplay loop that made Minecraft famous.</p>
+                        
+                        <h3>TECHNICAL DETAILS</h3>
+                        <div class="tech-specs">
+                            <div class="spec-item">
+                                <span class="spec-label">GRAPHICS:</span>
+                                <span>HTML5 Canvas with Pixel Art</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">PHYSICS:</span>
+                                <span>Custom 2D Physics Engine</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">WORLD SIZE:</span>
+                                <span>Infinite Horizontal Generation</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">BLOCKS:</span>
+                                <span>Grass, Dirt, Stone, Wood & More</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="minecraft-logo">⛏️</div>
+                        <p>Built with vanilla JavaScript, HTML5 Canvas, and lots of pixelated love!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Minecraft 2D. All blocks reserved.</p>
+            <p>Crafted with ❤️ for block enthusiasts everywhere</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
